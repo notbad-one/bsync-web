@@ -17,7 +17,7 @@ export function PrivacyPage() {
 
       <section class="grid grid-cols-1 gap-4 border-t border-[var(--border-default)] py-10 sm:grid-cols-[minmax(190px,0.4fr)_1fr] sm:gap-8"><h2 class="m-0 text-[1.4rem] tracking-[-0.02em]">Your controls</h2><p class="m-0 leading-loose text-[var(--text-secondary)]">You can leave a room, change or clear extension preferences, disable the overlay, remove the extension, clear this site's browser data, or choose a different sync server. Removing the extension clears its storage according to your browser's behavior.</p></section>
 
-      <section class="grid grid-cols-1 gap-4 border-t border-[var(--border-default)] py-10 sm:grid-cols-[minmax(190px,0.4fr)_1fr] sm:gap-8"><h2 class="m-0 text-[1.4rem] tracking-[-0.02em]">Source and contact</h2><p class="m-0 leading-loose text-[var(--text-secondary)]">The implementation can be inspected in the <a class="text-[var(--accent-cyan)]" href="https://github.com/BADtochka/BSync" rel="noreferrer">BSync source repository</a>. Report privacy questions or implementation discrepancies through the repository's issue tracker.</p></section>
+      <section class="grid grid-cols-1 gap-4 border-t border-[var(--border-default)] py-10 sm:grid-cols-[minmax(190px,0.4fr)_1fr] sm:gap-8"><h2 class="m-0 text-[1.4rem] tracking-[-0.02em]">Source and contact</h2><p class="m-0 leading-loose text-[var(--text-secondary)]">The implementation can be inspected in the <a class="text-[var(--accent-cyan)]" href="https://github.com/notbad-one/bsync-extension" rel="noreferrer">BSync source repository</a>. Report privacy questions or implementation discrepancies through the repository's issue tracker.</p></section>
     </article>
   );
 }

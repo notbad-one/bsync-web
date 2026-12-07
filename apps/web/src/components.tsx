@@ -26,7 +26,7 @@ export function Layout({ children }: { children: ComponentChildren }) {
         <nav class="flex items-center gap-4 font-[family-name:var(--font-mono)] text-[0.72rem] uppercase tracking-[0.08em] sm:gap-[clamp(1rem,3vw,2.5rem)]" aria-label="Primary navigation">
           <a class="hidden text-[var(--text-secondary)] no-underline hover:text-[var(--accent-cyan)] sm:block" href="/">Home</a>
           <a class="text-[var(--text-secondary)] no-underline hover:text-[var(--accent-cyan)]" href="/privacy">Privacy</a>
-          <a class="text-[var(--text-secondary)] no-underline hover:text-[var(--accent-cyan)]" href="https://github.com/BADtochka/BSync" rel="noreferrer">Source</a>
+          <a class="text-[var(--text-secondary)] no-underline hover:text-[var(--accent-cyan)]" href="https://github.com/notbad-one/bsync-extension" rel="noreferrer">Source</a>
         </nav>
       </header>
       <main class="relative z-10 mx-auto w-[min(100%-2rem,1280px)]">{children}</main>

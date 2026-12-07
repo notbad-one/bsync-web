@@ -1,0 +1,17 @@
+{
+  "name": "bsync-web",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run --cwd apps/web dev",
+    "build": "bun run --cwd apps/web build",
+    "preview": "bun run --cwd apps/web preview",
+    "compile": "bun run --cwd packages/invite compile && bun run --cwd packages/ui compile && bun run --cwd apps/web compile",
+    "test": "bun test",
+    "validate:pwa": "bun scripts/validate-web-pwa.ts"
+  }
+}

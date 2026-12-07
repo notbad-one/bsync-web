@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import preact from '@preact/preset-vite';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, type Plugin } from 'vite';
@@ -75,6 +76,7 @@ self.addEventListener('fetch', (event) => {
 
 export default defineConfig(({ command }) => ({
   plugins: [tailwindcss(), preact(), command === 'serve' && developmentCspPlugin(), serviceWorkerPlugin()],
+  envDir: fileURLToPath(new URL('../..', import.meta.url)),
   html: command === 'serve' ? { cspNonce: developmentStyleNonce } : undefined,
   server: {
     port: 5173,
@@ -83,9 +85,9 @@ export default defineConfig(({ command }) => ({
   build: {
     rollupOptions: {
       input: {
-        index: new URL('./index.html', import.meta.url).pathname,
-        invite: new URL('./invite/index.html', import.meta.url).pathname,
-        privacy: new URL('./privacy/index.html', import.meta.url).pathname,
+        index: fileURLToPath(new URL('./index.html', import.meta.url)),
+        invite: fileURLToPath(new URL('./invite/index.html', import.meta.url)),
+        privacy: fileURLToPath(new URL('./privacy/index.html', import.meta.url)),
       },
     },
   },
